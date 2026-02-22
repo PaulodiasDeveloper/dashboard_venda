@@ -20,8 +20,8 @@ pandas
 pillow
 pip
 plotly
-protobuf
-pyarrow
+protobuf==5.26.1
+streamlit==1.37.0
 pydeck
 python-dateutil
 pytz
