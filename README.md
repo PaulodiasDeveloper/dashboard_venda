@@ -2,6 +2,8 @@
 
 Este projeto é um dashboard interativo de vendas desenvolvido com Streamlit e Plotly, ideal para análise de dados comerciais. O objetivo é fornecer visualizações rápidas e intuitivas a partir de um arquivo JSON de vendas.
 
+### Link do Dashboard: https://dashboardvenda-ehjlgew3mnx8xhgjaoi8oy.streamlit.app/
+
 ## Funcionalidades
 - Visualização de dados de vendas por período
 - Gráficos interativos com Plotly
